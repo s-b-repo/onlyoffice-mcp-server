@@ -7,6 +7,13 @@ and this project follows [PEP 440](https://peps.python.org/pep-0440/) for
 version numbers (`MAJOR.MINOR.PATCH` plus pre-release tags like `a1`, `b1`,
 `rc1`).
 
+## [0.3.1](https://github.com/s-b-repo/onlyoffice-mcp-server/compare/v0.3.0...v0.3.1) (2026-12-13)
+
+
+### Documentation
+
+* add a no-warranty and authorized-use disclaimer ([b6dc882](https://github.com/s-b-repo/onlyoffice-mcp-server/commit/b6dc8829407d32bff9ce80a245091bee96579c60))
+
 ## [0.3.0a8] — 2026-05-28 — ⚠️ ALPHA
 
 **This is an alpha release.** Rich per-cell / per-slide formatting, image
